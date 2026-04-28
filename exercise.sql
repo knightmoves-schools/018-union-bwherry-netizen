@@ -1,1 +1,3 @@
--- Add your SQL here
+SELECT * FROM Grocery
+UNION
+SELECT * FROM Inventory;
